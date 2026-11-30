@@ -39,6 +39,6 @@
 最低支持 Android 4.4；毛玻璃、动态壁纸等系统特性在 Android 12 及以上效果最佳。
 
 ## 下载
-链接：https://xiaote1.lanzouw.com/b016la89sf
-密码：xiaote
-签名MD5：259f172bcb9692517ee05ca7f589d635
+- 链接：https://xiaote1.lanzouw.com/b016la89sf
+- 密码：xiaote
+- 签名MD5：259f172bcb9692517ee05ca7f589d635
